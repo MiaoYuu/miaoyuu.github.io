@@ -55,6 +55,10 @@ nav_order: 2
       Vivek Choudhary, Li Ding, Miao Yu <br>
       Presented at INFORMS MSOM Conference 2025, London, June 2025.
     </li>
+    <li>
+    <strong>From Operational Speed to Marketing Value: A Field Experiment on Delivery-Time Labels
+      Miao Yu, Jeffrey Hu
+    </li>
   </ul>
 </div>
 
