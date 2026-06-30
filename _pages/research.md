@@ -47,12 +47,6 @@ nav_order: 2
         Vivek Choudhary, Li Ding, Miao Yu<br>
         Presented at INFORMS MSOM Conference 2025, London, June 2025
       </li>
-    </ul>
-  </section>
-
-  <section class="research-topic">
-    <h3>Digital Marketing, Live Commerce, and Platform Design</h3>
-    <ul>
       <li>
         <strong>Measuring Sales Impacts of Influencers' Emotions: Evidence from Taobao Live Platform</strong><br>
         Miao Yu, Hailiang Chen, Yifan Dou
