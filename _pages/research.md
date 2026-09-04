@@ -43,7 +43,7 @@ nav_order: 2
       Presented at INFORMS MSOM Conference 2025, London, June 2025
     </li>
     <li>
-      <strong>From Operational Speed to Marketing Value: A Field Experiment on Delivery-Time Labels</strong><br>
+      <strong>Platform-Generated Information and Marketplace Behavior: A Large-Scale Field Experiment on a Delivery-Speed Badge</strong><br>
       Miao Yu, Jeffrey Hu
     </li>
   </ul>
