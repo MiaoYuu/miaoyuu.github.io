@@ -100,9 +100,8 @@ nav_order: 2
       </li>
       <li class="research-paper">
         <div class="research-paper-content">
-          <h3 class="research-paper-title">Platform Information Design and Consumer Behavior: Evidence from a Large-Scale Field Experiment</h3>
+          <h3 class="research-paper-title">Platform Information Design and Consumer Behavior</h3>
           <p class="research-paper-authors"><strong class="research-owner">Miao Yu</strong>, Yu Jeffrey Hu</p>
-          <p class="research-paper-meta">Working title</p>
         </div>
       </li>
     </ul>
