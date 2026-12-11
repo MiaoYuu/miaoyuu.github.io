@@ -55,9 +55,8 @@ nav_order: 2
       </li>
       <li class="research-paper">
         <div class="research-paper-content">
-          <h3 class="research-paper-title">AI-Assisted Operational Decision-Making</h3>
+          <h3 class="research-paper-title">From Optimization to Action: Augmenting Dispatching Decisions with Large Language Models</h3>
           <p class="research-paper-authors"><strong class="research-owner">Miao Yu</strong>, Guangrui Ma<sup>*</sup></p>
-          <p class="research-paper-meta">Research topic</p>
         </div>
       </li>
     </ul>
@@ -70,16 +69,40 @@ nav_order: 2
     <ul class="research-papers">
       <li class="research-paper">
         <div class="research-paper-content">
-          <h3 class="research-paper-title">Algorithmic Management and Worker Outcomes</h3>
+          <h3 class="research-paper-title">Less Pressure, More Prosperity? The Impact of Conservative Estimated Time of Arrival Algorithms on Food Delivery Rider Behaviors</h3>
           <p class="research-paper-authors"><strong class="research-owner">Miao Yu</strong>, Hailiang Chen, Yuan Cheng, Yu Jeffrey Hu</p>
-          <p class="research-paper-meta">Research topic</p>
+          <p class="research-paper-meta">Finalist, <a href="https://sme.cuhk.edu.cn/en/article/3421" target="_blank" rel="noopener noreferrer">POMS-HK International Conference Best Student Paper Award, 2026</a></p>
+          <div class="research-paper-actions">
+            <a class="research-paper-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4631152" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a>
+            <details class="research-paper-details">
+              <summary><span class="details-closed">Details</span><span class="details-open">Hide details</span></summary>
+              <div class="research-details-body">
+                <dl class="research-detail-grid">
+                  <dt>Selected presentations</dt>
+                  <dd>
+                    <ul>
+                      <li>Conference on Information Systems and Technology (CIST), 2025 · Atlanta, USA</li>
+                      <li>Statistical Challenges in Electronic Commerce Research (SCECR), 2025 · Paphos, Cyprus</li>
+                      <li>Workshop on Information Systems and Economics (WISE), 2024 · Bangkok, Thailand</li>
+                      <li>Joint University Summer Workshop on Information Systems (JUSWIS), 2023 · Hong Kong, China</li>
+                      <li>Statistical Challenges in Electronic Commerce Research (SCECR), 2022 · Madrid, Spain</li>
+                    </ul>
+                  </dd>
+                  <dt>Patent citation</dt>
+                  <dd>
+                    <p>Listed as an examiner-cited non-patent reference in <a href="https://patents.google.com/patent/CN114529116B/zh#nplCitations" target="_blank" rel="noopener noreferrer">Chinese patent CN114529116B <span aria-hidden="true">↗</span></a>, granted to Meituan in 2025.</p>
+                  </dd>
+                </dl>
+              </div>
+            </details>
+          </div>
         </div>
       </li>
       <li class="research-paper">
         <div class="research-paper-content">
-          <h3 class="research-paper-title">Information Design and Consumer Behavior on Digital Platforms</h3>
+          <h3 class="research-paper-title">Platform-Generated Information and Marketplace Behavior: A Large-Scale Field Experiment</h3>
           <p class="research-paper-authors"><strong class="research-owner">Miao Yu</strong>, Yu Jeffrey Hu</p>
-          <p class="research-paper-meta">Research topic</p>
+          <p class="research-paper-meta">Working title</p>
         </div>
       </li>
     </ul>
