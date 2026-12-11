@@ -55,7 +55,7 @@ nav_order: 2
       </li>
       <li class="research-paper">
         <div class="research-paper-content">
-          <h3 class="research-paper-title">From Optimization to Action: Augmenting Dispatching Decisions with Large Language Models</h3>
+          <h3 class="research-paper-title">From Optimization to Action: Augmenting Operational Decision-Making with Large Language Models</h3>
           <p class="research-paper-authors"><strong class="research-owner">Miao Yu</strong>, Guangrui Ma<sup>*</sup></p>
         </div>
       </li>
@@ -100,7 +100,7 @@ nav_order: 2
       </li>
       <li class="research-paper">
         <div class="research-paper-content">
-          <h3 class="research-paper-title">Platform-Generated Information and Marketplace Behavior: A Large-Scale Field Experiment</h3>
+          <h3 class="research-paper-title">Platform Information Design and Consumer Behavior: Evidence from a Large-Scale Field Experiment</h3>
           <p class="research-paper-authors"><strong class="research-owner">Miao Yu</strong>, Yu Jeffrey Hu</p>
           <p class="research-paper-meta">Working title</p>
         </div>
