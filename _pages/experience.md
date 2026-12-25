@@ -39,7 +39,7 @@ nav_order: 5
         <h3 class="faculty-entry-title">Meituan</h3>
         <div class="faculty-detail-row">
           <p class="faculty-entry-secondary">Former Machine Learning Scientist (Research Intern)</p>
-          <span class="faculty-entry-date">Dec 2021 – Oct 2022; Apr 2026 – Aug 2026</span>
+          <span class="faculty-entry-date">Dec 2021 – Oct 2022</span>
         </div>
       </article>
     </div>
