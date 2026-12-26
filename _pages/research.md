@@ -88,10 +88,6 @@ nav_order: 2
                       <li>Statistical Challenges in Electronic Commerce Research (SCECR), 2022 · Madrid, Spain</li>
                     </ul>
                   </dd>
-                  <dt>Patent citation</dt>
-                  <dd>
-                    <p>Listed as an examiner-cited non-patent reference in <a href="https://patents.google.com/patent/CN114529116B/zh#nplCitations" target="_blank" rel="noopener noreferrer">Chinese patent CN114529116B <span aria-hidden="true">↗</span></a>, granted in 2025.</p>
-                  </dd>
                 </dl>
               </div>
             </details>
