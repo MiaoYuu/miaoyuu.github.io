@@ -12,12 +12,29 @@ social: false
 ---
 
 <div class="home-background-summary">
-  <section class="home-background-group" aria-labelledby="home-experience">
-    <h2 id="home-experience">Professional Experience</h2>
-    <div class="home-background-record home-experience-records">
-      <p><span class="home-experience-label"><strong>City University of Hong Kong</strong> — Assistant Professor of Information Systems</span><span class="home-experience-date">Jul 2026 – Present</span></p>
-      <p><span class="home-experience-label"><strong>Ping An Technology</strong> — Machine Learning Scientist (Research Intern)</span><span class="home-experience-date">Jun 2024 – Apr 2026</span></p>
+  <section class="home-background-group research-archive" aria-labelledby="home-selected-research">
+    <div class="home-research-heading">
+      <h2 id="home-selected-research">Selected Research</h2>
+      <a href="{{ '/Research/' | relative_url }}">All research <span aria-hidden="true">→</span></a>
     </div>
+    <ul class="research-papers">
+      <li class="research-paper">
+        <div class="research-paper-content">
+          <h3 class="research-paper-title">
+            <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5111865" target="_blank" rel="noopener noreferrer">Gov-RAG: Designing AI-Assisted Government Consultation through Institutional Relations&nbsp;<span aria-hidden="true">↗</span></a>
+          </h3>
+          <p class="research-paper-authors"><strong class="research-owner">Miao Yu</strong>, Hailiang Chen</p>
+        </div>
+      </li>
+      <li class="research-paper">
+        <div class="research-paper-content">
+          <h3 class="research-paper-title">
+            <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4631152" target="_blank" rel="noopener noreferrer">Less Pressure, More Prosperity? The Impact of Conservative Estimated Time of Arrival Algorithms on Food Delivery Rider Behaviors&nbsp;<span aria-hidden="true">↗</span></a>
+          </h3>
+          <p class="research-paper-authors"><strong class="research-owner">Miao Yu</strong>, Hailiang Chen, Yuan Cheng, Yu Jeffrey Hu</p>
+        </div>
+      </li>
+    </ul>
   </section>
 
   <section class="home-background-group" aria-labelledby="home-contact">

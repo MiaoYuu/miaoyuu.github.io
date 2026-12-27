@@ -1,22 +1,21 @@
 ---
-layout: cv
+layout: null
 permalink: /cv/
 title: CV
 nav: false
-nav_order: 7
-cv_pdf: resume.pdf
-description: "Full curriculum vitae available for viewing and download."
+sitemap: false
 ---
-
-<!-- _pages/cv.md -->
-
-<div style="max-width:900px; margin:auto;">
-  <p style="margin-bottom:20px;">
-    You can view or download the latest version of my CV below.
-    <br>
-    <a href="/assets/pdf/resume.pdf" download="MiaoYu_CV.pdf" style="display:inline-block; margin-top:10px; background:#0059b2; color:#fff; padding:8px 18px; border-radius:6px; text-decoration:none;">Download PDF</a>
-  </p>
-  <div style="border:1px solid #eee; border-radius:8px; overflow:hidden;">
-    <embed src="/assets/pdf/resume.pdf" width="100%" height="850px" type="application/pdf">
-  </div>
-</div>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="{{ '/Experience/' | absolute_url }}">
+    <meta http-equiv="refresh" content="0; url={{ '/Experience/' | relative_url }}">
+    <title>Experience | Miao Yu</title>
+  </head>
+  <body>
+    <p><a href="{{ '/Experience/' | relative_url }}">View Miao Yu’s experience and education</a></p>
+  </body>
+</html>

@@ -22,7 +22,7 @@ nav_order: 2
               <summary><span class="details-closed">Details</span><span class="details-open">Hide details</span></summary>
               <div class="research-details-body">
                 <dl class="research-detail-grid">
-                  <dt>Media coverage</dt>
+                  <dt>Public engagement</dt>
                   <dd>
                     <p><a href="https://www.ftchinese.com/story/001105201" target="_blank" rel="noopener noreferrer">FT Chinese <span aria-hidden="true">↗</span></a>, <a href="https://www.hkubs.hku.hk/research/thought-leadership/ft-chinese-column/a-new-chapter-in-smart-governance-ai-empowering-innovation-in-government-services/" target="_blank" rel="noopener noreferrer">HKU Business School <span aria-hidden="true">↗</span></a></p>
                   </dd>
@@ -44,7 +44,7 @@ nav_order: 2
       <li class="research-paper">
         <div class="research-paper-content">
           <h3 class="research-paper-title">Agent-RF: Automated Risk Factor Engineering with Agentic AI in Bank Risk Control</h3>
-          <p class="research-paper-authors">Hongwei Zhuang, <strong class="research-owner">Miao Yu</strong>, Hailiang Chen, Jianming Wang<sup>*</sup></p>
+          <p class="research-paper-authors">Hongwei Zhuang, <strong class="research-owner">Miao Yu</strong>, Hailiang Chen, Jianming Wang</p>
         </div>
       </li>
       <li class="research-paper">
@@ -56,7 +56,7 @@ nav_order: 2
       <li class="research-paper">
         <div class="research-paper-content">
           <h3 class="research-paper-title">From Optimization to Action: Augmenting Operational Decision-Making with Large Language Models</h3>
-          <p class="research-paper-authors"><strong class="research-owner">Miao Yu</strong>, Guangrui Ma<sup>*</sup></p>
+          <p class="research-paper-authors"><strong class="research-owner">Miao Yu</strong>, Guangrui Ma</p>
         </div>
       </li>
     </ul>
@@ -102,6 +102,4 @@ nav_order: 2
       </li>
     </ul>
   </section>
-
-  <p class="research-industry-note"><sup>*</sup> Industry collaborator</p>
 </div>
