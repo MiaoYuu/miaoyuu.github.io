@@ -15,7 +15,7 @@ social: false
   <section class="home-background-group research-archive" aria-labelledby="home-selected-research">
     <div class="home-research-heading">
       <h2 id="home-selected-research">Selected Research</h2>
-      <a href="{{ '/Research/' | relative_url }}">All research <span aria-hidden="true">→</span></a>
+      <a href="/Research/">All research <span aria-hidden="true">→</span></a>
     </div>
     <ul class="research-papers">
       <li class="research-paper">
